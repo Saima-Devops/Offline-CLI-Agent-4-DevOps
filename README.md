@@ -393,7 +393,7 @@ pytest
 Developed by:\
 **Saima Usman**\
 DevOps & Cloud Enthusiast\
-**GitHub:** https://github.com/Saima-Devops\
+**GitHub:** https://github.com/Saima-Devops
 
 -----
 
